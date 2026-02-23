@@ -1,0 +1,288 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- 1. Hero Section with Scroll Animation -->
+<div class="hero-scroll-container">
+    <div class="hero-sticky">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-overlay">
+            <div class="hero-content reveal">
+                <h1>صعود به سوی <br><span style="color:var(--accent)">عظمت</span></h1>
+                <p>تجربه‌ای بی‌نظیر از یک باشگاه لوکس. مجهزترین دستگاه‌های روز دنیا، مربیان سطح جهانی، و فضایی که تنها
+                    برای نتیجه گرفتن طراحی شده است.</p>
+                <a href="#pricing" class="btn">مشاهده تعرفه‌ها</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 2. About Section -->
+<section id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-img reveal">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                    alt="نمای داخلی باشگاه">
+            </div>
+            <div class="about-content reveal">
+                <span class="subtitle">فلسفه ما</span>
+                <h2>چرا باشگاه تایتان؟</h2>
+                <p>ما فقط یک فضا برای تمرین کردن فراهم نمی‌کنیم. ما پناهگاهی ساخته‌ایم برای کسانی که انتظارات بیشتری از
+                    خودشان دارند. مجموعه ما ترکیبی از زیبایی‌شناسی صنعتی و امکانات رفاهی پرمیوم است.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>۱۵۰۰+</h3>
+                        <p>متر مربع فضا</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>۲۰+</h3>
+                        <p>مربی متخصص</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>۲۴/۷</h3>
+                        <p>ساعت کاری</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>۱۰۰٪</h3>
+                        <p>تضمین نتیجه</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. Programs Section -->
+<section id="programs" style="background: var(--bg-deep)">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="subtitle">تخصص‌های ما</span>
+            <h2>برنامه‌های تمرینی ویژه</h2>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card reveal">
+                <h3>قدرت و عضله‌سازی</h3>
+                <p>برنامه‌های جامع بدنسازی و پاورلیفتینگ با استفاده از حرفه‌ای‌ترین تجهیزات.</p>
+            </div>
+            <div class="program-card reveal">
+                <h3>تمرینات تناوبی (HIIT)</h3>
+                <p>تمرینات پرفشار برای چربی‌سوزی سریع و افزایش فوق‌العاده‌ی استقامت بدنی.</p>
+            </div>
+            <div class="program-card reveal">
+                <h3>بوکس و رزمی</h3>
+                <p>یادگیری تکنیک‌های مبارزه از فایترهای حرفه‌ای در رینگ اختصاصی باشگاه.</p>
+            </div>
+            <div class="program-card reveal">
+                <h3>یوگا و ریکاوری</h3>
+                <p>بازیابی آرامش ذهن و بدن با جلسات هدایت‌شده‌ی یوگا و ابزارهای پیشرفته ریکاوری.</p>
+            </div>
+            <div class="program-card reveal">
+                <h3>کراس‌فیت پلاس</h3>
+                <p>آمادگی جسمانی کاربردی با شدت بالا برای آماده‌سازی شما در برابر هر چالشی.</p>
+            </div>
+            <div class="program-card reveal">
+                <h3>تغذیه و ذهنیت</h3>
+                <p>مشاوره‌ی تخصصی تغذیه و کوچینگ ذهنی برای بهینه‌سازی تمرکز و انگیزه شما.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 4. Trainers Section -->
+<section id="trainers">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="subtitle">تایتان‌ها را بشناسید</span>
+            <h2>مربیان سطح اول جهانی</h2>
+        </div>
+        <div class="trainers-grid">
+            <div class="trainer-card reveal">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="مربی ۱">
+                </div>
+                <div class="trainer-info">
+                    <h3>آرمین رستمی</h3>
+                    <p>سرمربی قدرتی</p>
+                </div>
+            </div>
+            <div class="trainer-card reveal">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="مربی ۲">
+                </div>
+                <div class="trainer-info">
+                    <h3>سارا تهرانی</h3>
+                    <p>متخصص کراس‌فیت</p>
+                </div>
+            </div>
+            <div class="trainer-card reveal">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="مربی ۳">
+                </div>
+                <div class="trainer-info">
+                    <h3>امیرعلی راد</h3>
+                    <p>استاد هنرهای رزمی</p>
+                </div>
+            </div>
+            <div class="trainer-card reveal">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="مربی ۴">
+                </div>
+                <div class="trainer-info">
+                    <h3>نیلوفر کیانی</h3>
+                    <p>مربی ارشد یوگا</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 5. Pricing Section -->
+<section id="pricing" style="background: var(--bg-deep)">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="subtitle">عضویت‌ها</span>
+            <h2>تعرفه‌های شفاف و حرفه‌ای</h2>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card reveal">
+                <h3>استاندارد</h3>
+                <div class="price">۱,۵۰۰<span>هزارتومان / ماهیانه</span></div>
+                <ul>
+                    <li>دسترسی کامل به سالن وزنه</li>
+                    <li>استفاده از کمدهای هوشمند</li>
+                    <li>یک جلسه رایگان با مربی خصوصی</li>
+                    <li>دسترسی به کافه پروتئین</li>
+                </ul>
+            </div>
+            <div class="pricing-card featured reveal">
+                <h3>حرفه‌ای (Pro)</h3>
+                <div class="price">۲,۸۰۰<span>هزارتومان / ماهیانه</span></div>
+                <ul>
+                    <li>تمامی امکانات پکیج استاندارد</li>
+                    <li>شرکت نامحدود در کلاس‌های گروهی</li>
+                    <li>دسترسی کامل به اتاق ریکاوری (ماساژ)</li>
+                    <li>برنامه غذایی ماهانه اختصاصی</li>
+                </ul>
+            </div>
+            <div class="pricing-card reveal">
+                <h3>وی‌آی‌پی (VIP)</h3>
+                <div class="price">۴,۵۰۰<span>هزارتومان / ماهیانه</span></div>
+                <ul>
+                    <li>تمامی امکانات پرو</li>
+                    <li>مربی خصوصی تمام وقت (۴ جلسه/هفته)</li>
+                    <li>سرویس حوله و خشکشویی اختصاصی</li>
+                    <li>امکان آوردن ۲ مهمان در ماه</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. Testimonials Section -->
+<section id="testimonials">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="subtitle">داستان موفقیت اعضا</span>
+            <h2>نظرات ورزشکاران</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+                <p>«باشگاه تایتان مسیر ورزشی من رو تغییر داد. محیطش به شدت حرفه‌ای و آرومه و همه فقط رو یک چیز تمرکز
+                    دارن: بهتر شدن.»</p>
+                <div class="user-info">
+                    <div class="name">کامران م.</div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal">
+                <p>«تجهیزات اینجا دیوانه‌کننده‌ست! حرفه‌ای‌ترین دستگاه‌هایی که تا حالا یک جا دیدم. ارزش هر یک ریالی که
+                    بابت
+                    عضویت میدید رو داره.»</p>
+                <div class="user-info">
+                    <div class="name">رضا شریفی</div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal">
+                <p>«کلاس‌های کراس‌فیت سارا به شدت سنگین ولی فوق‌العاده مؤثره. تا حالا تو هیچ باشگاه دیگه‌ای همچین
+                    پیشرفتی نداشتم.»</p>
+                <div class="user-info">
+                    <div class="name">نگین احمدی</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 7. CTA Section -->
+<section id="contact"
+    style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80'); background-size: cover; background-position: center; padding: 150px 0;">
+    <div class="container" style="text-align: center;">
+        <div class="reveal">
+            <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">آماده‌ای تبدیل به یک <br><span
+                    style="color:var(--accent)">تایتان</span> بشی؟</h2>
+            <p style="font-size: 1.25rem; margin-bottom: 3rem; max-width: 700px; margin-inline: auto;">همین امروز ثبت
+                نام
+                کنید و برای ماه اول ۵۰٪ تخفیف بگیرید. ظرفیت ثبت‌نام محدود است.</p>
+            <a href="#" class="btn">دریافت پیشنهاد ویژه</a>
+        </div>
+    </div>
+</section>
+
+<!-- 8. Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="logo footer-logo" style="font-family: 'Lalezar', cursive; letter-spacing: 1px;">
+                    TITAN<span>GYM</span></div>
+                <p style="color:var(--text-secondary)">مجموعه ورزشی لوکس برای افراد حرفه‌ای. واقع در قلب تهران، با
+                    بالاترین استانداردهای جهانی.</p>
+            </div>
+            <div class="footer-links">
+                <h4>دسترسی سریع</h4>
+                <ul>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#programs">برنامه‌ها</a></li>
+                    <li><a href="#trainers">مربیان</a></li>
+                    <li><a href="#pricing">تعرفه‌ها</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>پشتیبانی</h4>
+                <ul>
+                    <li><a href="#">سوالات متداول</a></li>
+                    <li><a href="#">قوانین و مقررات</a></li>
+                    <li><a href="#">تماس با ما</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>خبرنامه اختصاصی</h4>
+                <p style="font-size: 0.8rem; margin-bottom: 1rem;">دریافت جدیدترین نکات تمرینی و اخبار باشگاه.</p>
+                <form onsubmit="event.preventDefault(); alert('با موفقیت ثبت شد!')">
+                    <input type="email" placeholder="ایمیل خود را وارد کنید"
+                        style="width: 100%; padding: 0.8rem; background: var(--bg-card); border: 1px solid var(--border); color: white; margin-bottom: 1rem; font-family: inherit;">
+                    <button class="btn btn-sm" style="width: 100%;">عضویت در خبرنامه</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 1403 باشگاه تایتان - تمامی حقوق محفوظ است.
+        </div>
+    </div>
+</footer>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Pass frame URLs from Django to JS
+    const frameUrls = [
+        {% for frame in hero_frames %}
+    "{% static 'images/hero_frames/' %}{{ frame }}",
+        {% endfor %}
+    ];
+</script>
+{% endblock %}

@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>باشگاه تایتان | مجموعه ورزشی لوکس</title>
+
+    <!-- Meta Tags -->
+    <meta name="description"
+        content="باشگاه تایتان - مجهزترین مجموعه ورزشی و بدنسازی با مربیان متخصص و تجهیزات استاندارد جهانی. به جمع حرفه‌ای‌ها بپیوندید.">
+    <meta property="og:title" content="باشگاه تایتان | مجموعه ورزشی لوکس">
+    <meta property="og:description" content="سطح جدیدی از تناسب اندام را در باشگاه تایتان تجربه کنید.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo"
+                style="font-family: 'Lalezar', cursive; letter-spacing: 1px;">TITAN<span>GYM</span></a>
+            <div class="nav-right" style="display: flex; align-items: center; gap: 2rem;">
+                <nav class="nav-links">
+                    <a href="#about">درباره ما</a>
+                    <a href="#programs">برنامه‌ها</a>
+                    <a href="#trainers">مربیان</a>
+                    <a href="#pricing">تعرفه‌ها</a>
+                </nav>
+                <a href="#contact" class="btn btn-sm join-btn">ثبت نام</a>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- JS -->
+    <script src="{% static 'js/main.js' %}" defer></script>
+    {% block extra_js %}{% endblock %}
+</body>
+
+</html>
